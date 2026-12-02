@@ -1,0 +1,16 @@
+# Data is never committed (download it with ucimlrepo, see README)
+data/
+
+# Trained models are large and can be rebuilt with `python -m retail.train`
+models/*.joblib
+
+# Python / Jupyter / environment
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# macOS
+.DS_Store

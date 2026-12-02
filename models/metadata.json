@@ -1,0 +1,70 @@
+{
+  "model_name": "HistGradientBoosting (MAE loss)",
+  "model_file": "spend_model.joblib",
+  "trained_on": "training customers only (80%)",
+  "cutoff": "2011-09-11",
+  "horizon_days": 90,
+  "target": "target_spend_90d: net spend (\u00a3) in the 90 days after the cutoff",
+  "features": [
+    "recency_days",
+    "tenure_days",
+    "frequency",
+    "monetary_total",
+    "monetary_avg_invoice",
+    "n_products",
+    "avg_basket_items",
+    "avg_days_between_invoices",
+    "return_rate",
+    "spend_last_30d",
+    "spend_last_90d",
+    "country"
+  ],
+  "numeric_features": [
+    "recency_days",
+    "tenure_days",
+    "frequency",
+    "monetary_total",
+    "monetary_avg_invoice",
+    "n_products",
+    "avg_basket_items",
+    "avg_days_between_invoices",
+    "return_rate",
+    "spend_last_30d",
+    "spend_last_90d"
+  ],
+  "categorical_features": [
+    "country"
+  ],
+  "best_params": {
+    "min_samples_leaf": 10,
+    "max_leaf_nodes": 7,
+    "max_iter": 400,
+    "learning_rate": 0.05,
+    "l2_regularization": 0.0
+  },
+  "metrics": {
+    "train": {
+      "mae": 495.25931320994124,
+      "rmse": 2934.332459389424,
+      "r2": 0.23969189347804543
+    },
+    "cv": {
+      "mae": 527.7731359353922,
+      "rmse": 2405.986981781759,
+      "r2": 0.3455055258491581
+    },
+    "test": {
+      "mae": 724.5365631830316,
+      "rmse": 5007.029770225186,
+      "r2": 0.2181401605896951
+    }
+  },
+  "versions": {
+    "python": "3.13.7",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "random_state": 42
+}

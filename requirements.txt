@@ -1,0 +1,19 @@
+# Pinned versions (Python 3.11+; built and tested with Python 3.13.7)
+ipykernel==7.4.0
+joblib==1.6.0
+jupyter==1.1.1
+matplotlib==3.11.2
+nbconvert==7.17.2
+nbformat==5.11.1
+numpy==2.5.5
+openpyxl==3.1.5
+pandas==3.1.2
+pyarrow==26.0.1
+pytest==9.2.0
+scikit-learn==1.9.1
+scipy==1.18.1
+seaborn==0.13.2
+streamlit==1.68.0
+ucimlrepo==0.0.7
+# installs src/retail so notebooks, tests and the app can import it
+-e .
